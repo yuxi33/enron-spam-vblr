@@ -1,0 +1,56 @@
+{
+  "archives": {
+    "enron1.tar.gz": {
+      "ham": 3672,
+      "spam": 1500,
+      "empty": 17,
+      "sha256": "3d6a1fcced6c30b1701a3fd04c6b912d7046208f6ef6f4fdcf022f64bdc6c32f"
+    },
+    "enron2.tar.gz": {
+      "ham": 4361,
+      "spam": 1496,
+      "sha256": "9b5bf5c4844eb4ecead52de8c676ff8761c2d7037fdc175851c88ef52c827315"
+    },
+    "enron3.tar.gz": {
+      "ham": 4012,
+      "spam": 1500,
+      "sha256": "9321ca1c195b45b6f0fb795963a8020ff317e7ebac2c102205272f0b91a1ac0b"
+    },
+    "enron4.tar.gz": {
+      "ham": 1500,
+      "spam": 4500,
+      "empty": 35,
+      "sha256": "61be71c59d7e9fdf99df63b814ddbeb18e0c9e8a69ce691d8e4e8127ed3588aa"
+    },
+    "enron5.tar.gz": {
+      "ham": 1500,
+      "spam": 3675,
+      "sha256": "d7b839c2a7071b6d52f1d76be8d05e66733d872614475fad7522740d7c60540d"
+    },
+    "enron6.tar.gz": {
+      "ham": 1500,
+      "spam": 4500,
+      "sha256": "283f70c45a7d819e0b988536fbb8e21cc17c17a22998403c2255d2c38cbfc5a0"
+    }
+  },
+  "conflicts": 0,
+  "raw": 33716,
+  "empty": 52,
+  "retained": 28997,
+  "seed": 42,
+  "features": 1000,
+  "splits": {
+    "train": [
+      10145,
+      10152
+    ],
+    "valid": [
+      2174,
+      2176
+    ],
+    "test": [
+      2174,
+      2176
+    ]
+  }
+}

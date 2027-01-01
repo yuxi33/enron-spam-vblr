@@ -1,0 +1,10 @@
+/data/
+/tmp/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.docx
+*.zip
+*.pdf
+*.npz
